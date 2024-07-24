@@ -106,7 +106,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -143,3 +142,5 @@ collect.py
 
 poetry.lock
 pyproject.toml
+config.bat
+node_modules
